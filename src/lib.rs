@@ -1,5 +1,6 @@
 pub mod autostart;
 pub mod buffer;
+pub mod capture;
 pub mod clock;
 pub mod config;
 pub mod hotkey;
