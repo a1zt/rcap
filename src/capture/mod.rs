@@ -1,3 +1,4 @@
+pub mod audio;
 pub mod d3d;
 pub mod pacer;
 pub mod video_dxgi;
